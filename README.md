@@ -38,3 +38,4 @@ When creating the Java classes in IntelliJ IDEA, the destination directory dialo
 ## 4. AI Use
 
 Used Gemini to draft the initial implementations of `Artist.java`, `Song.java`, `Playlist.java`, `Main.java`, and `LabTests.java`, step-by-step guidance for the UML diagram, and the `README.md` structure. Local AI inline code completion in IntelliJ IDEA was turned off in Settings (`Editor > General > Code Completion > Inline`). All code was compiled, tested, and pushed manually.   
+Author: Miras67
